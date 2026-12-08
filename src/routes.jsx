@@ -1,7 +1,7 @@
 import React from 'react'
 import { Router, Route } from 'react-router'
 
-import Home from './feature/home'
+import Home from './feature/home/index.jsx'
 
 const Routes = (props) => (
   <Router {...props}>

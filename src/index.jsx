@@ -4,7 +4,7 @@ import { browserHistory } from 'react-router'
 
 import 'bootstrap/dist/css/bootstrap.min.css'
 
-import Routes from './routes'
+import Routes from './routes.jsx'
 
 ReactDOM.render(
   <Routes history={browserHistory} />,
